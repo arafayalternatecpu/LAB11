@@ -1,4 +1,5 @@
 #Writing statements to input data into the variables
+print("STORAGE ESTIMATOR : ONLINE")
 student_name= input("Enter your name : ")
 file_count = int (input("Enter number of files : "))
 average_size_mb = float(input("Enter average file size in MB : "))
